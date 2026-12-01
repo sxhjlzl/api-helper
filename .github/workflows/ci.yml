@@ -36,7 +36,7 @@ jobs:
           java-version: "21"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Compile, test and verify
         run: ./gradlew :check :verifyPluginProjectConfiguration --stacktrace
@@ -67,7 +67,7 @@ jobs:
           java-version: "21"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Verify against recommended IDE versions
         run: ./gradlew :verifyPlugin --stacktrace
